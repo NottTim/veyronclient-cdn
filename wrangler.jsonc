@@ -2,6 +2,6 @@
   "name": "veyronclient-cdn",
   "compatibility_date": "2026-12-14",
   "assets": {
-    "directory": "."
+    "directory": "./public"
   }
 }
