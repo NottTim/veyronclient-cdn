@@ -1,5 +1,5 @@
 {
-  "rev": 1797349589511,
+  "rev": 1797435783582,
   "cosmetics": [
     {
       "id": "example_cape",
@@ -26,6 +26,42 @@
         "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
         "bytes": 767,
         "url": "https://cdn.veyronclient.net/cosmetics/example_cape/8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad.json"
+      }
+    },
+    {
+      "id": "veyron_lightning_cape",
+      "type": "cape",
+      "name": "Veyron Lightning Cape",
+      "public": false,
+      "price_eur": 0,
+      "rev": 1,
+      "texture": {
+        "sha256": "f6ca7757fef190cdbfa05196e8a4b5c1f8b86be5d0f305be6983f50848546d93",
+        "bytes": 23320,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_lightning_cape/f6ca7757fef190cdbfa05196e8a4b5c1f8b86be5d0f305be6983f50848546d93.png",
+        "w": 512,
+        "h": 256
+      },
+      "preview": {
+        "sha256": "70e9d2fc30905d4030776f80ade65ee2d7a5374b02b072a94f349630f3a0cd4d",
+        "bytes": 50889,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_lightning_cape/70e9d2fc30905d4030776f80ade65ee2d7a5374b02b072a94f349630f3a0cd4d.png",
+        "w": 256,
+        "h": 256
+      },
+      "model": {
+        "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
+        "bytes": 767,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_lightning_cape/8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad.json"
+      },
+      "animation": {
+        "sha256": "4c296f2e7f225a616ccfb6ebedfc1ae2a23c23491da128988b2d81cfaad61e46",
+        "bytes": 360393,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_lightning_cape/4c296f2e7f225a616ccfb6ebedfc1ae2a23c23491da128988b2d81cfaad61e46.png",
+        "w": 80,
+        "h": 2048,
+        "frames": 16,
+        "fps": 10
       }
     }
   ]
