@@ -16,6 +16,7 @@ const SRC = join(ROOT, 'cosmetics-src');
 const PUB = join(ROOT, 'public', 'cosmetics');
 const CDN = 'https://cdn.veyronclient.net';
 const MAX_TEX = 256 * 1024;
+const MAX_ANIM = 1024 * 1024;
 const HD = [[64, 32], [128, 64], [256, 128], [512, 256]];   // allowed cape texture sizes (ratio 2:1)
 
 const sha256 = (buf) => createHash('sha256').update(buf).digest('hex');
@@ -67,13 +68,31 @@ for (const id of readdirSync(SRC).filter((d) => statSync(join(SRC, d)).isDirecto
     const preview = existsSync(join(dir, 'preview.png')) ? emit('preview.png') : null;
     const model = existsSync(join(dir, 'model.geo.json')) ? emit('model.geo.json') : null;
 
+    // animated capes: animation.png = the cape FRONT (texture (1,1), 10x16 units at the texture's scale) once per frame,
+    // stacked top to bottom; meta.animation = { frames, fps }. The texture itself stays the still image (frame 1).
+    let animation = null;
+    if (existsSync(join(dir, 'animation.png'))) {
+        const a = meta.animation ?? {};
+        if (!Number.isInteger(a.frames) || a.frames < 2 || a.frames > 64) die(`${id}: meta.animation.frames must be 2..64`);
+        if (!Number.isInteger(a.fps) || a.fps < 1 || a.fps > 30) die(`${id}: meta.animation.fps must be 1..30`);
+        const fw = texture.w / 64 * 10, fh = texture.w / 64 * 16;
+        animation = emit('animation.png', (buf, f) => {
+            if (buf.length > MAX_ANIM) die(`${id}/${f}: ${buf.length} bytes > 1 MB`);
+            const d = pngDims(buf);
+            if (!d || d.w !== fw || d.h !== fh * a.frames) die(`${id}/${f}: must be ${fw}x${fh * a.frames} (${a.frames} fronts of ${fw}x${fh})`);
+        });
+        animation.frames = a.frames;
+        animation.fps = a.fps;
+    }
+
     const entry = { id, type: 'cape', name: meta.name, public: !!meta.public, price_eur: meta.price_eur ?? 0, rev: meta.rev ?? 1, texture };
     if (preview) entry.preview = preview;
     if (model) entry.model = model;
+    if (animation) entry.animation = animation;
 
     fullList.push(entry);
     if (entry.public) publicList.push(entry);   // public index: no is_public/price needed, it's all public here
-    console.log(`  ${id}: texture ${texture.w}x${texture.h} ${texture.sha256.slice(0, 8)}… (${entry.public ? 'public' : 'private'})`);
+    console.log(`  ${id}: texture ${texture.w}x${texture.h} ${texture.sha256.slice(0, 8)}…${animation ? `, ${animation.frames} frames @ ${animation.fps} fps` : ''} (${entry.public ? 'public' : 'private'})`);
 }
 
 writeFileSync(join(PUB, 'index.json'), JSON.stringify({ rev: Date.now(), cosmetics: publicList }, null, 2));
