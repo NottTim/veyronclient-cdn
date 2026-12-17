@@ -85,7 +85,8 @@ for (const id of readdirSync(SRC).filter((d) => statSync(join(SRC, d)).isDirecto
         animation.fps = a.fps;
     }
 
-    const entry = { id, type: 'cape', name: meta.name, public: !!meta.public, price_eur: meta.price_eur ?? 0, rev: meta.rev ?? 1, texture };
+    // catalog key "price" (renamed from price_eur on main, 3ba4f75); old meta.json files still say price_eur
+    const entry = { id, type: 'cape', name: meta.name, public: !!meta.public, price: meta.price ?? meta.price_eur ?? 0, rev: meta.rev ?? 1, texture };
     if (preview) entry.preview = preview;
     if (model) entry.model = model;
     if (animation) entry.animation = animation;

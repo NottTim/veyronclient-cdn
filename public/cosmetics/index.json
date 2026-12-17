@@ -1,12 +1,12 @@
 {
-  "rev": 1797443698303,
+  "rev": 1797532700583,
   "cosmetics": [
     {
       "id": "example_cape",
       "type": "cape",
       "name": "Veyron Starter Cape",
       "public": true,
-      "price_eur": 0,
+      "price": 0,
       "rev": 1,
       "texture": {
         "sha256": "eac6d75f890d15688f767fa303dbee9767a73d446c016fe8c7a0f4fc4951c43e",
