@@ -41,7 +41,7 @@
       "id": "veyron_beta_cape",
       "type": "cape",
       "name": "Veyron Beta Cape",
-      "public": true,
+      "public": false,
       "price": 0,
       "rev": 1,
       "texture": {
@@ -185,8 +185,8 @@
       "id": "veyron_lightning_cape",
       "type": "cape",
       "name": "Veyron Lightning Cape",
-      "public": false,
-      "price": 0,
+      "public": true,
+      "price": 250,
       "rev": 1,
       "texture": {
         "sha256": "f6ca7757fef190cdbfa05196e8a4b5c1f8b86be5d0f305be6983f50848546d93",
@@ -293,8 +293,8 @@
       "id": "example_cape",
       "type": "cape",
       "name": "Veyron Starter Cape",
-      "public": true,
-      "price": 400,
+      "public": false,
+      "price": 0,
       "rev": 1,
       "texture": {
         "sha256": "eac6d75f890d15688f767fa303dbee9767a73d446c016fe8c7a0f4fc4951c43e",
