@@ -293,7 +293,7 @@
       "id": "example_cape",
       "type": "cape",
       "name": "Veyron Starter Cape",
-      "public": false,
+      "public": true,
       "price": 0,
       "rev": 1,
       "texture": {
