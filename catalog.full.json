@@ -2,33 +2,6 @@
   "rev": 1797532700585,
   "cosmetics": [
     {
-      "id": "example_cape",
-      "type": "cape",
-      "name": "Veyron Starter Cape",
-      "public": true,
-      "price": 400,
-      "rev": 1,
-      "texture": {
-        "sha256": "eac6d75f890d15688f767fa303dbee9767a73d446c016fe8c7a0f4fc4951c43e",
-        "bytes": 316,
-        "url": "https://cdn.veyronclient.net/cosmetics/example_cape/eac6d75f890d15688f767fa303dbee9767a73d446c016fe8c7a0f4fc4951c43e.png",
-        "w": 64,
-        "h": 32
-      },
-      "preview": {
-        "sha256": "1556261a4decd3b34ca6ac5cb7f606ff8fd18d074277664d1723593947689fd3",
-        "bytes": 55125,
-        "url": "https://cdn.veyronclient.net/cosmetics/example_cape/1556261a4decd3b34ca6ac5cb7f606ff8fd18d074277664d1723593947689fd3.png",
-        "w": 256,
-        "h": 256
-      },
-      "model": {
-        "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
-        "bytes": 767,
-        "url": "https://cdn.veyronclient.net/cosmetics/example_cape/8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad.json"
-      }
-    },
-    {
       "id": "veyron_admin_cape",
       "type": "cape",
       "name": "Veyron Admin Cape",
@@ -314,6 +287,33 @@
         "h": 2048,
         "frames": 16,
         "fps": 10
+      }
+    },
+    {
+      "id": "example_cape",
+      "type": "cape",
+      "name": "Veyron Starter Cape",
+      "public": true,
+      "price": 400,
+      "rev": 1,
+      "texture": {
+        "sha256": "eac6d75f890d15688f767fa303dbee9767a73d446c016fe8c7a0f4fc4951c43e",
+        "bytes": 316,
+        "url": "https://cdn.veyronclient.net/cosmetics/example_cape/eac6d75f890d15688f767fa303dbee9767a73d446c016fe8c7a0f4fc4951c43e.png",
+        "w": 64,
+        "h": 32
+      },
+      "preview": {
+        "sha256": "1556261a4decd3b34ca6ac5cb7f606ff8fd18d074277664d1723593947689fd3",
+        "bytes": 55125,
+        "url": "https://cdn.veyronclient.net/cosmetics/example_cape/1556261a4decd3b34ca6ac5cb7f606ff8fd18d074277664d1723593947689fd3.png",
+        "w": 256,
+        "h": 256
+      },
+      "model": {
+        "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
+        "bytes": 767,
+        "url": "https://cdn.veyronclient.net/cosmetics/example_cape/8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad.json"
       }
     },
     {
