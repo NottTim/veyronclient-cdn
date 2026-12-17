@@ -351,6 +351,42 @@
         "frames": 48,
         "fps": 16
       }
+    },
+    {
+      "id": "natsuki_cape",
+      "type": "cape",
+      "name": "Natsuki Cape",
+      "public": true,
+      "price": 650,
+      "rev": 1,
+      "texture": {
+        "sha256": "59da8c2b6ed59cd036a9607f96ac2d136b123045a4d16b300a423d7cdcd113d0",
+        "bytes": 22444,
+        "url": "https://cdn.veyronclient.net/cosmetics/natsuki_cape/59da8c2b6ed59cd036a9607f96ac2d136b123045a4d16b300a423d7cdcd113d0.png",
+        "w": 512,
+        "h": 256
+      },
+      "preview": {
+        "sha256": "851e3ed2815b99d8d8bfaa389bdfc9d453ce31ad2cce9b83c06e32898cec9e1e",
+        "bytes": 74703,
+        "url": "https://cdn.veyronclient.net/cosmetics/natsuki_cape/851e3ed2815b99d8d8bfaa389bdfc9d453ce31ad2cce9b83c06e32898cec9e1e.png",
+        "w": 256,
+        "h": 256
+      },
+      "model": {
+        "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
+        "bytes": 767,
+        "url": "https://cdn.veyronclient.net/cosmetics/natsuki_cape/8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad.json"
+      },
+      "animation": {
+        "sha256": "5dc576c6239bb07ab76e8943949fd56a2aa0e00671c3be8ac5426b91a9d816c5",
+        "bytes": 567870,
+        "url": "https://cdn.veyronclient.net/cosmetics/natsuki_cape/5dc576c6239bb07ab76e8943949fd56a2aa0e00671c3be8ac5426b91a9d816c5.png",
+        "w": 80,
+        "h": 4096,
+        "frames": 32,
+        "fps": 10
+      }
     }
   ]
 }
