@@ -41,7 +41,9 @@ for (const id of readdirSync(SRC).filter((d) => statSync(join(SRC, d)).isDirecto
     const dir = join(SRC, id);
     const meta = JSON.parse(readFileSync(join(dir, 'meta.json'), 'utf8'));
     if (meta.id !== id) die(`${id}/meta.json id "${meta.id}" != folder`);
-    if (meta.type !== 'cape') die(`${id}: only type "cape" in v1`);
+    // wings: the same 2:1 canvas as a cape, only its right strip x 46..64 (of 64) is used - the Veyron launcher's Cape Physics
+    // pack draws the wings from there, the client paints that strip into the wearer's cape texture
+    if (meta.type !== 'cape' && meta.type !== 'wings') die(`${id}: type must be "cape" or "wings"`);
 
     const outDir = join(PUB, id);
     mkdirSync(outDir, { recursive: true });
@@ -63,7 +65,7 @@ for (const id of readdirSync(SRC).filter((d) => statSync(join(SRC, d)).isDirecto
         if (buf.length > MAX_TEX) die(`${id}/${f}: ${buf.length} bytes > 256 KB`);
         const d = pngDims(buf);
         if (!d) die(`${id}/${f}: not a PNG`);
-        if (!HD.some(([w, h]) => d.w === w && d.h === h)) die(`${id}/${f}: ${d.w}x${d.h} not an allowed cape size (64x32 or HD 2:1)`);
+        if (!HD.some(([w, h]) => d.w === w && d.h === h)) die(`${id}/${f}: ${d.w}x${d.h} not an allowed size (64x32 or HD 2:1, like a cape)`);
     });
     const preview = existsSync(join(dir, 'preview.png')) ? emit('preview.png') : null;
     const model = existsSync(join(dir, 'model.geo.json')) ? emit('model.geo.json') : null;
@@ -72,6 +74,7 @@ for (const id of readdirSync(SRC).filter((d) => statSync(join(SRC, d)).isDirecto
     // stacked top to bottom; meta.animation = { frames, fps }. The texture itself stays the still image (frame 1).
     let animation = null;
     if (existsSync(join(dir, 'animation.png'))) {
+        if (meta.type !== 'cape') die(`${id}: only capes can be animated`);
         const a = meta.animation ?? {};
         if (!Number.isInteger(a.frames) || a.frames < 2 || a.frames > 64) die(`${id}: meta.animation.frames must be 2..64`);
         if (!Number.isInteger(a.fps) || a.fps < 1 || a.fps > 30) die(`${id}: meta.animation.fps must be 1..30`);
@@ -86,7 +89,7 @@ for (const id of readdirSync(SRC).filter((d) => statSync(join(SRC, d)).isDirecto
     }
 
     // catalog key "price" (renamed from price_eur on main, 3ba4f75); old meta.json files still say price_eur
-    const entry = { id, type: 'cape', name: meta.name, public: !!meta.public, price: meta.price ?? meta.price_eur ?? 0, rev: meta.rev ?? 1, texture };
+    const entry = { id, type: meta.type, name: meta.name, public: !!meta.public, price: meta.price ?? meta.price_eur ?? 0, rev: meta.rev ?? 1, texture };
     if (preview) entry.preview = preview;
     if (model) entry.model = model;
     if (animation) entry.animation = animation;

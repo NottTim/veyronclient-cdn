@@ -351,6 +351,28 @@
         "frames": 48,
         "fps": 16
       }
+    },
+    {
+      "id": "veyron_test_wings",
+      "type": "wings",
+      "name": "Veyron Test Wings",
+      "public": false,
+      "price": 0,
+      "rev": 1,
+      "texture": {
+        "sha256": "d5037c95f95e32e94c023444a80b69fdab8179135a92e9af6449172caca74d16",
+        "bytes": 3170,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_test_wings/d5037c95f95e32e94c023444a80b69fdab8179135a92e9af6449172caca74d16.png",
+        "w": 512,
+        "h": 256
+      },
+      "preview": {
+        "sha256": "dbfdc24f9e905fb7039e4a9576f6c85524a075357b4278a30bc30c9b0e060c8b",
+        "bytes": 24081,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_test_wings/dbfdc24f9e905fb7039e4a9576f6c85524a075357b4278a30bc30c9b0e060c8b.png",
+        "w": 256,
+        "h": 256
+      }
     }
   ]
 }
