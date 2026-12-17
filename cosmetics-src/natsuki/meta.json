@@ -1,12 +1,12 @@
 {
-  "id": "natsuki",
+  "id": "natsuki_cape",
   "type": "cape",
   "name": "Natsuki Cape",
   "public": false,
   "price_eur": 0,
   "rev": 1,
   "animation": {
-    "frames": 48,
-    "fps": 16
+    "frames": 32,
+    "fps": 10
   }
 }
