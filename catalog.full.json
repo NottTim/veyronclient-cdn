@@ -320,8 +320,8 @@
       "id": "veyron_rose_cape",
       "type": "cape",
       "name": "Veyron Rose Cape",
-      "public": false,
-      "price": 0,
+      "public": true,
+      "price": 650,
       "rev": 1,
       "texture": {
         "sha256": "882f38ef39d8a0457761f943d6c017318b442898ae8a9508680137e5eca1dac3",
