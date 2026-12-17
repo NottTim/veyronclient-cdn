@@ -32,7 +32,7 @@
       "id": "veyron_admin_cape",
       "type": "cape",
       "name": "Veyron Admin Cape",
-      "public": false,
+      "public": true,
       "price": 0,
       "rev": 1,
       "texture": {
@@ -68,7 +68,7 @@
       "id": "veyron_beta_cape",
       "type": "cape",
       "name": "Veyron Beta Cape",
-      "public": true,
+      "public": false,
       "price": 0,
       "rev": 1,
       "texture": {
