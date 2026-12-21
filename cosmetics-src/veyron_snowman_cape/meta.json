@@ -1,1 +1,1 @@
-{ "id": "veyron_snowman_cape", "type": "cape", "name": "Snowman", "public": false, "price_eur": 0, "rev": 1 }
+{ "id": "veyron_snowman_cape", "type": "cape", "name": "Snowman", "public": false, "price_eur": 0, "rev": 2, "animation": { "frames": 48, "fps": 16 } }
