@@ -387,6 +387,42 @@
         "frames": 32,
         "fps": 10
       }
+    },
+    {
+      "id": "veyron_lt5_cape",
+      "type": "cape",
+      "name": "LT5 lil bro",
+      "public": false,
+      "price": 0,
+      "rev": 1,
+      "texture": {
+        "sha256": "41a11b84aef7e408075ed7ea67313462dbb0ef936be79b4cb4a7bc2ab343f1b2",
+        "bytes": 34225,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_lt5_cape/41a11b84aef7e408075ed7ea67313462dbb0ef936be79b4cb4a7bc2ab343f1b2.png",
+        "w": 512,
+        "h": 256
+      },
+      "preview": {
+        "sha256": "06d6f604bc61626e087e2abeddaa60f058ea62584d7144321df8838f88a19b52",
+        "bytes": 112827,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_lt5_cape/06d6f604bc61626e087e2abeddaa60f058ea62584d7144321df8838f88a19b52.png",
+        "w": 256,
+        "h": 256
+      },
+      "model": {
+        "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
+        "bytes": 767,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_lt5_cape/8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad.json"
+      },
+      "animation": {
+        "sha256": "92a4a7350d1b95d988b06200802b3bb018fc15a46bfad60a9ef5cefadac4e615",
+        "bytes": 464296,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_lt5_cape/92a4a7350d1b95d988b06200802b3bb018fc15a46bfad60a9ef5cefadac4e615.png",
+        "w": 80,
+        "h": 2048,
+        "frames": 16,
+        "fps": 10
+      }
     }
   ]
 }
