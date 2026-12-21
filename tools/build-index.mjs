@@ -16,7 +16,7 @@ const SRC = join(ROOT, 'cosmetics-src');
 const PUB = join(ROOT, 'public', 'cosmetics');
 const CDN = 'https://cdn.veyronclient.net';
 const MAX_TEX = 256 * 1024;
-const MAX_ANIM = 1024 * 1024;
+const MAX_ANIM = 2 * 1024 * 1024;   // launcher + client accept 2 MB strips
 const HD = [[64, 32], [128, 64], [256, 128], [512, 256]];   // allowed cape texture sizes (ratio 2:1)
 
 const sha256 = (buf) => createHash('sha256').update(buf).digest('hex');
