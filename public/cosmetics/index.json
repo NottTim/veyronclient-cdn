@@ -1,5 +1,5 @@
 {
-  "rev": 1797971737178,
+  "rev": 1797981369415,
   "cosmetics": [
     {
       "id": "veyron_lightning_cape",
@@ -115,11 +115,11 @@
       "name": "Kitty",
       "public": true,
       "price": 650,
-      "rev": 1,
+      "rev": 2,
       "texture": {
-        "sha256": "59f2aa1c1885eb365eda96c7ab86e88920b0989f6cd26d78bfab82f782358fd4",
-        "bytes": 17454,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_kitty_cape/59f2aa1c1885eb365eda96c7ab86e88920b0989f6cd26d78bfab82f782358fd4.png",
+        "sha256": "85d786a4d14b426eccbf3342e16e4a8f2cf4fa9753acb8a394ec83435a04ec6c",
+        "bytes": 13232,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_kitty_cape/85d786a4d14b426eccbf3342e16e4a8f2cf4fa9753acb8a394ec83435a04ec6c.png",
         "w": 512,
         "h": 256
       },
@@ -136,9 +136,9 @@
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_kitty_cape/8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad.json"
       },
       "animation": {
-        "sha256": "e35e35a7e63d9c714cac58a59bad51b6c10e1d6a5a6999472dd4b9f06105cadd",
-        "bytes": 449847,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_kitty_cape/e35e35a7e63d9c714cac58a59bad51b6c10e1d6a5a6999472dd4b9f06105cadd.png",
+        "sha256": "84ddf5e6bc39c2957c4935a6d4279ea9d35defaf19094dd7aed167430d95dc33",
+        "bytes": 348909,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_kitty_cape/84ddf5e6bc39c2957c4935a6d4279ea9d35defaf19094dd7aed167430d95dc33.png",
         "w": 80,
         "h": 4096,
         "frames": 32,
@@ -259,11 +259,11 @@
       "name": "Pink Hearts",
       "public": true,
       "price": 650,
-      "rev": 1,
+      "rev": 2,
       "texture": {
-        "sha256": "c0bf77f5fe0a701bd6522791d0145b8f5159e111020ec1e6b08f3ff4176988e9",
-        "bytes": 16151,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_pink_hearts_cape/c0bf77f5fe0a701bd6522791d0145b8f5159e111020ec1e6b08f3ff4176988e9.png",
+        "sha256": "3d4668a2870ee4a0842dc5557ebb379db18371ac33dacf85ad50312b6d58e6d2",
+        "bytes": 13861,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_pink_hearts_cape/3d4668a2870ee4a0842dc5557ebb379db18371ac33dacf85ad50312b6d58e6d2.png",
         "w": 512,
         "h": 256
       },
@@ -280,9 +280,9 @@
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_pink_hearts_cape/8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad.json"
       },
       "animation": {
-        "sha256": "a09db14b29d476c30f403af7bef372d3a4c5be61dab23c3a46b8f372cd1d305d",
-        "bytes": 483938,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_pink_hearts_cape/a09db14b29d476c30f403af7bef372d3a4c5be61dab23c3a46b8f372cd1d305d.png",
+        "sha256": "6534e2aaad24b02757fd70410cc62b7ce6223a6cef22e4ff97544709e9ed83db",
+        "bytes": 436700,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_pink_hearts_cape/6534e2aaad24b02757fd70410cc62b7ce6223a6cef22e4ff97544709e9ed83db.png",
         "w": 80,
         "h": 3840,
         "frames": 30,
@@ -295,11 +295,11 @@
       "name": "Veyron Christmas",
       "public": true,
       "price": 0,
-      "rev": 1,
+      "rev": 2,
       "texture": {
-        "sha256": "191d2b4b44d8689423dba7f6c74bb07a42af419db5a9a8e6b785e40339003cff",
-        "bytes": 29800,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_christmas_cape/191d2b4b44d8689423dba7f6c74bb07a42af419db5a9a8e6b785e40339003cff.png",
+        "sha256": "9da8f8761ef319dfb4c9770b994fefc3ad88ea577666ebbfbbb16caec639df60",
+        "bytes": 22944,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_christmas_cape/9da8f8761ef319dfb4c9770b994fefc3ad88ea577666ebbfbbb16caec639df60.png",
         "w": 512,
         "h": 256
       },
@@ -316,9 +316,9 @@
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_christmas_cape/8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad.json"
       },
       "animation": {
-        "sha256": "d9174d2981174b91f07b7d6051d2c5e6d0fc3094edf2a8e4582eeb2b29a62f9a",
-        "bytes": 1227958,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_christmas_cape/d9174d2981174b91f07b7d6051d2c5e6d0fc3094edf2a8e4582eeb2b29a62f9a.png",
+        "sha256": "b0ad355d6d39b6bcc20fa238464997c5a94a403f82c3a31797bc6dc813c69a6e",
+        "bytes": 950012,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_christmas_cape/b0ad355d6d39b6bcc20fa238464997c5a94a403f82c3a31797bc6dc813c69a6e.png",
         "w": 80,
         "h": 6144,
         "frames": 48,
