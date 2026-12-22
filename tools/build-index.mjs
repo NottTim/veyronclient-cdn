@@ -1,20 +1,23 @@
-// Veyron Cosmetics CDN build (Node, no dependencies).
-//   node tools/build-index.mjs
-// Reads cosmetics-src/<id>/meta.json + raw files, validates cape textures, writes content-addressed files to
-// public/cosmetics/<id>/<sha256>.<ext>, the public catalog public/cosmetics/index.json (public entries only), and
-// catalog.full.json at the repo root (ALL entries, incl. non-public - loaded into the API, never served publicly).
+// Veyron Cosmetics CDN (Node, no dependencies). public/ is the only copy of the files, catalog.full.json the only list.
+//   node tools/build-index.mjs                 check everything and rewrite public/cosmetics/index.json
+//   node tools/build-index.mjs <folder> [...]  add / update capes first; the folders can be anywhere, they stay out of the repo
 //
-// Content addressing means a changed file gets a new name, so clients and the CDN never cache a stale version.
+// A cape folder is named like the cape id and holds: meta.json { id, type: "cape", name, public, price, rev, animation?: { frames, fps } },
+// texture.png and optionally preview.png, model.geo.json, animation.png.
+//
+// Files are stored as public/cosmetics/<id>/<sha256>.<ext>: a changed file gets a new name, so nobody caches a stale version.
+// Old files are never deleted here, the live API catalog may still point at them. catalog.full.json (ALL entries, read by the
+// shop and loaded into the API) is not served by the CDN; public/cosmetics/index.json has the public entries only.
 
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync, readdirSync, mkdirSync, rmSync, existsSync, statSync } from 'node:fs';
-import { join, dirname, extname } from 'node:path';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { join, dirname, extname, basename, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const SRC = join(ROOT, 'cosmetics-src');
 const PUB = join(ROOT, 'public', 'cosmetics');
-const CDN = 'https://cdn.veyronclient.net';
+const CATALOG = join(ROOT, 'catalog.full.json');
+const CDN = 'https://cdn.veyronclient.net/';
 const MAX_TEX = 256 * 1024;
 const MAX_ANIM = 2 * 1024 * 1024;   // launcher + client accept 2 MB strips
 const HD = [[64, 32], [128, 64], [256, 128], [512, 256]];   // allowed cape texture sizes (ratio 2:1)
@@ -31,74 +34,78 @@ function pngDims(buf) {
 
 function die(msg) { console.error('build-index: ' + msg); process.exit(1); }
 
-if (!existsSync(SRC)) die('cosmetics-src/ not found');
-if (existsSync(join(ROOT, 'public'))) rmSync(join(ROOT, 'public'), { recursive: true, force: true });
-mkdirSync(PUB, { recursive: true });
-
-const publicList = [], fullList = [];
-
-for (const id of readdirSync(SRC).filter((d) => statSync(join(SRC, d)).isDirectory())) {
-    const dir = join(SRC, id);
+// Validates one cape folder, copies its files into public/ and returns its catalog entry. old = its current entry, if any.
+function addCape(dir, old) {
+    const id = basename(dir);
+    if (!existsSync(join(dir, 'meta.json'))) die(`${dir}: no meta.json`);
     const meta = JSON.parse(readFileSync(join(dir, 'meta.json'), 'utf8'));
-    if (meta.id !== id) die(`${id}/meta.json id "${meta.id}" != folder`);
-    if (meta.type !== 'cape') die(`${id}: only type "cape" in v1`);
+    if (!/^[a-zA-Z0-9_-]{1,96}$/.test(id) || meta.id !== id) die(`${id}/meta.json id "${meta.id}" != folder`);
+    if (meta.type !== 'cape') die(`${id}: only type "cape"`);
+    if (!existsSync(join(dir, 'texture.png'))) die(`${id}: no texture.png`);
 
-    const outDir = join(PUB, id);
-    mkdirSync(outDir, { recursive: true });
-
-    // one addressable file: hash -> public/cosmetics/<id>/<hash><ext>, returns the entry
+    const files = [];   // written only when the whole cape is valid
     const emit = (file, validate) => {
         const buf = readFileSync(join(dir, file));
-        if (validate) validate(buf, file);
-        const h = sha256(buf);
-        const ext = extname(file);
-        writeFileSync(join(outDir, h + ext), buf);
-        const e = { sha256: h, bytes: buf.length, url: `${CDN}/cosmetics/${id}/${h}${ext}` };
         const d = pngDims(buf);
-        if (d) { e.w = d.w; e.h = d.h; }
-        return e;
+        if (file.endsWith('.png') && !d) die(`${id}/${file}: not a PNG`);
+        if (validate) validate(buf, d);
+        const h = sha256(buf), name = h + extname(file);
+        files.push([name, buf]);
+        return { sha256: h, bytes: buf.length, url: `${CDN}cosmetics/${id}/${name}`, ...d };
     };
 
-    const texture = emit('texture.png', (buf, f) => {
-        if (buf.length > MAX_TEX) die(`${id}/${f}: ${buf.length} bytes > 256 KB`);
-        const d = pngDims(buf);
-        if (!d) die(`${id}/${f}: not a PNG`);
-        if (!HD.some(([w, h]) => d.w === w && d.h === h)) die(`${id}/${f}: ${d.w}x${d.h} not an allowed cape size (64x32 or HD 2:1)`);
+    const texture = emit('texture.png', (buf, d) => {
+        if (buf.length > MAX_TEX) die(`${id}/texture.png: ${buf.length} bytes > 256 KB`);
+        if (!HD.some(([w, h]) => d.w === w && d.h === h)) die(`${id}/texture.png: ${d.w}x${d.h} not an allowed cape size (64x32 or HD 2:1)`);
     });
-    const preview = existsSync(join(dir, 'preview.png')) ? emit('preview.png') : null;
-    const model = existsSync(join(dir, 'model.geo.json')) ? emit('model.geo.json') : null;
+    // name / public / price of a cape that is already listed are edited in catalog.full.json (shop), so those stay
+    const entry = {
+        id, type: 'cape', name: old?.name ?? meta.name, public: old?.public ?? !!meta.public, price: old?.price ?? meta.price ?? 0,
+        rev: meta.rev ?? 1, texture,
+    };
+    if (existsSync(join(dir, 'preview.png'))) entry.preview = emit('preview.png');
+    if (existsSync(join(dir, 'model.geo.json'))) entry.model = emit('model.geo.json');
 
     // animated capes: animation.png = the cape FRONT (texture (1,1), 10x16 units at the texture's scale) once per frame,
     // stacked top to bottom; meta.animation = { frames, fps }. The texture itself stays the still image (frame 1).
-    let animation = null;
     if (existsSync(join(dir, 'animation.png'))) {
-        const a = meta.animation ?? {};
-        if (!Number.isInteger(a.frames) || a.frames < 2 || a.frames > 64) die(`${id}: meta.animation.frames must be 2..64`);
-        if (!Number.isInteger(a.fps) || a.fps < 1 || a.fps > 30) die(`${id}: meta.animation.fps must be 1..30`);
+        const { frames, fps } = meta.animation ?? {};
+        if (!Number.isInteger(frames) || frames < 2 || frames > 64) die(`${id}: meta.animation.frames must be 2..64`);
+        if (!Number.isInteger(fps) || fps < 1 || fps > 30) die(`${id}: meta.animation.fps must be 1..30`);
         const fw = texture.w / 64 * 10, fh = texture.w / 64 * 16;
-        animation = emit('animation.png', (buf, f) => {
-            if (buf.length > MAX_ANIM) die(`${id}/${f}: ${buf.length} bytes > 1 MB`);
-            const d = pngDims(buf);
-            if (!d || d.w !== fw || d.h !== fh * a.frames) die(`${id}/${f}: must be ${fw}x${fh * a.frames} (${a.frames} fronts of ${fw}x${fh})`);
+        entry.animation = emit('animation.png', (buf, d) => {
+            if (buf.length > MAX_ANIM) die(`${id}/animation.png: ${buf.length} bytes > 2 MB`);
+            if (d.w !== fw || d.h !== fh * frames) die(`${id}/animation.png: must be ${fw}x${fh * frames} (${frames} fronts of ${fw}x${fh})`);
         });
-        animation.frames = a.frames;
-        animation.fps = a.fps;
+        Object.assign(entry.animation, { frames, fps });
     }
 
-    // catalog key "price" (renamed from price_eur on main, 3ba4f75); old meta.json files still say price_eur
-    const entry = { id, type: 'cape', name: meta.name, public: !!meta.public, price: meta.price ?? meta.price_eur ?? 0, rev: meta.rev ?? 1, texture };
-    if (preview) entry.preview = preview;
-    if (model) entry.model = model;
-    if (animation) entry.animation = animation;
-
-    fullList.push(entry);
-    if (entry.public) publicList.push(entry);   // public index: no is_public/price needed, it's all public here
-    console.log(`  ${id}: texture ${texture.w}x${texture.h} ${texture.sha256.slice(0, 8)}…${animation ? `, ${animation.frames} frames @ ${animation.fps} fps` : ''} (${entry.public ? 'public' : 'private'})`);
+    mkdirSync(join(PUB, id), { recursive: true });
+    for (const [name, buf] of files) writeFileSync(join(PUB, id, name), buf);
+    return entry;
 }
 
-writeFileSync(join(PUB, 'index.json'), JSON.stringify({ rev: Date.now(), cosmetics: publicList }, null, 2));
-writeFileSync(join(ROOT, 'catalog.full.json'), JSON.stringify({ rev: Date.now(), cosmetics: fullList }, null, 2));
-// serve the content-addressed files forever; they never change under a given name
-writeFileSync(join(ROOT, 'public', '_headers'), '/cosmetics/*/*\n  Cache-Control: public, max-age=31536000, immutable\n');
+const catalog = JSON.parse(readFileSync(CATALOG, 'utf8'));
+const folders = process.argv.slice(2);
+for (const folder of folders) {
+    const dir = resolve(folder), i = catalog.cosmetics.findIndex((c) => c.id === basename(dir));
+    const entry = addCape(dir, catalog.cosmetics[i]);
+    if (i < 0) catalog.cosmetics.push(entry); else catalog.cosmetics[i] = entry;
+    console.log(`  ${entry.id}: ${i < 0 ? 'added' : 'updated'} (${entry.public ? 'public' : 'private'}, price ${entry.price})`);
+}
 
-console.log(`build-index: ${fullList.length} cosmetics (${publicList.length} public) -> public/cosmetics/, catalog.full.json`);
+// every file the catalog names must exist with exactly these bytes, otherwise clients refuse it
+const bad = [];
+for (const c of catalog.cosmetics) for (const kind of ['texture', 'preview', 'model', 'animation']) {
+    const f = c[kind];
+    if (!f) continue;
+    const path = f.url.startsWith(CDN) ? join(ROOT, 'public', f.url.slice(CDN.length)) : '';
+    if (!path || !existsSync(path)) bad.push(`${c.id}: ${kind} is missing in public/`);
+    else if (sha256(readFileSync(path)) !== f.sha256) bad.push(`${c.id}: ${kind} does not match its sha256`);
+}
+if (bad.length) die('\n  ' + bad.join('\n  '));
+
+if (folders.length) { catalog.rev = Date.now(); writeFileSync(CATALOG, JSON.stringify(catalog, null, 2)); }
+const list = catalog.cosmetics.filter((c) => c.public);
+writeFileSync(join(PUB, 'index.json'), JSON.stringify({ rev: catalog.rev, cosmetics: list }, null, 2));
+console.log(`build-index: ${catalog.cosmetics.length} cosmetics ok (${list.length} public in index.json)`);

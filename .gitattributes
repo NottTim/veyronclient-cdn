@@ -1,0 +1,2 @@
+# File names in public/ are the sha256 of the bytes: git must never change line endings there.
+public/** -text
