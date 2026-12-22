@@ -392,7 +392,7 @@
       "id": "veyron_lt5_cape",
       "type": "cape",
       "name": "LT5 lil bro",
-      "public": true,
+      "public": false,
       "price": 0,
       "rev": 1,
       "texture": {
@@ -429,7 +429,7 @@
       "type": "cape",
       "name": "Kitty",
       "public": true,
-      "price": 0,
+      "price": 650,
       "rev": 1,
       "texture": {
         "sha256": "59f2aa1c1885eb365eda96c7ab86e88920b0989f6cd26d78bfab82f782358fd4",
@@ -465,7 +465,7 @@
       "type": "cape",
       "name": "Rose Red",
       "public": true,
-      "price": 0,
+      "price": 650,
       "rev": 1,
       "texture": {
         "sha256": "7f08ffa8f95e383b60903c369301300e02db74d4714838cb4452608f430a24a6",
@@ -501,7 +501,7 @@
       "type": "cape",
       "name": "Rose Blue",
       "public": true,
-      "price": 0,
+      "price": 650,
       "rev": 1,
       "texture": {
         "sha256": "3a1e3e2c46be4c356d106c43fe69b2ce88d9cf488a7e85d106cbe6800aac6f0b",
@@ -537,7 +537,7 @@
       "type": "cape",
       "name": "Clover",
       "public": true,
-      "price": 0,
+      "price": 650,
       "rev": 2,
       "texture": {
         "sha256": "6d0efcd0ba67863fabfb33507c6b2f02fe999666f3bdf2e1b4fc17948a4acd9c",
@@ -573,7 +573,7 @@
       "type": "cape",
       "name": "Pink Hearts",
       "public": true,
-      "price": 0,
+      "price": 650,
       "rev": 1,
       "texture": {
         "sha256": "c0bf77f5fe0a701bd6522791d0145b8f5159e111020ec1e6b08f3ff4176988e9",
@@ -645,7 +645,7 @@
       "type": "cape",
       "name": "Snowman",
       "public": true,
-      "price": 0,
+      "price": 650,
       "rev": 2,
       "texture": {
         "sha256": "513bfcad7dfaf94fd32611b47ae3b0002e41f131ff7a41d69fc1d506c31869e4",
