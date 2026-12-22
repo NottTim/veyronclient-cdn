@@ -392,7 +392,7 @@
       "id": "veyron_lt5_cape",
       "type": "cape",
       "name": "LT5 lil bro",
-      "public": false,
+      "public": true,
       "price": 0,
       "rev": 1,
       "texture": {
@@ -428,7 +428,7 @@
       "id": "veyron_kitty_cape",
       "type": "cape",
       "name": "Kitty",
-      "public": false,
+      "public": true,
       "price": 0,
       "rev": 1,
       "texture": {
@@ -464,7 +464,7 @@
       "id": "veyron_rose_red_cape",
       "type": "cape",
       "name": "Rose Red",
-      "public": false,
+      "public": true,
       "price": 0,
       "rev": 1,
       "texture": {
@@ -500,7 +500,7 @@
       "id": "veyron_rose_blue_cape",
       "type": "cape",
       "name": "Rose Blue",
-      "public": false,
+      "public": true,
       "price": 0,
       "rev": 1,
       "texture": {
@@ -536,7 +536,7 @@
       "id": "veyron_clover_cape",
       "type": "cape",
       "name": "Clover",
-      "public": false,
+      "public": true,
       "price": 0,
       "rev": 2,
       "texture": {
@@ -572,7 +572,7 @@
       "id": "veyron_pink_hearts_cape",
       "type": "cape",
       "name": "Pink Hearts",
-      "public": false,
+      "public": true,
       "price": 0,
       "rev": 1,
       "texture": {
@@ -608,7 +608,7 @@
       "id": "veyron_christmas_cape",
       "type": "cape",
       "name": "Veyron Christmas",
-      "public": false,
+      "public": true,
       "price": 0,
       "rev": 1,
       "texture": {
@@ -644,7 +644,7 @@
       "id": "veyron_snowman_cape",
       "type": "cape",
       "name": "Snowman",
-      "public": false,
+      "public": true,
       "price": 0,
       "rev": 2,
       "texture": {
