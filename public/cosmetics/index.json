@@ -1,5 +1,5 @@
 {
-  "rev": 1797981369415,
+  "rev": 1797982285390,
   "cosmetics": [
     {
       "id": "veyron_lightning_cape",
@@ -43,11 +43,11 @@
       "name": "Veyron Rose Cape",
       "public": true,
       "price": 650,
-      "rev": 1,
+      "rev": 2,
       "texture": {
-        "sha256": "882f38ef39d8a0457761f943d6c017318b442898ae8a9508680137e5eca1dac3",
-        "bytes": 6394,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_cape/882f38ef39d8a0457761f943d6c017318b442898ae8a9508680137e5eca1dac3.png",
+        "sha256": "469be675fb16c056c8ec30343a149c7c5df14caedf1c94b3602a98dde75f270f",
+        "bytes": 8856,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_cape/469be675fb16c056c8ec30343a149c7c5df14caedf1c94b3602a98dde75f270f.png",
         "w": 512,
         "h": 256
       },
@@ -64,9 +64,9 @@
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_cape/8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad.json"
       },
       "animation": {
-        "sha256": "d080698239f3f7a97d11f60e1f5baf313798c988d99af295ac898e9499dbb624",
-        "bytes": 331048,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_cape/d080698239f3f7a97d11f60e1f5baf313798c988d99af295ac898e9499dbb624.png",
+        "sha256": "6ca5f030833afcf2dfdc9ea60662a94f4952d30e3f820795e42dace51f35b96b",
+        "bytes": 421512,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_cape/6ca5f030833afcf2dfdc9ea60662a94f4952d30e3f820795e42dace51f35b96b.png",
         "w": 80,
         "h": 6144,
         "frames": 48,
@@ -117,9 +117,9 @@
       "price": 650,
       "rev": 2,
       "texture": {
-        "sha256": "85d786a4d14b426eccbf3342e16e4a8f2cf4fa9753acb8a394ec83435a04ec6c",
-        "bytes": 13232,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_kitty_cape/85d786a4d14b426eccbf3342e16e4a8f2cf4fa9753acb8a394ec83435a04ec6c.png",
+        "sha256": "7a87b98d2a5c3538ba0add8a29df56c780f5ebf7aeda4ae46b5f997bcc49d79f",
+        "bytes": 13445,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_kitty_cape/7a87b98d2a5c3538ba0add8a29df56c780f5ebf7aeda4ae46b5f997bcc49d79f.png",
         "w": 512,
         "h": 256
       },
@@ -136,9 +136,9 @@
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_kitty_cape/8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad.json"
       },
       "animation": {
-        "sha256": "84ddf5e6bc39c2957c4935a6d4279ea9d35defaf19094dd7aed167430d95dc33",
-        "bytes": 348909,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_kitty_cape/84ddf5e6bc39c2957c4935a6d4279ea9d35defaf19094dd7aed167430d95dc33.png",
+        "sha256": "0d98f0ea04c7a439cc55316e70186c8fdd7a27eb3d74dfc08a5b3c2d0884152f",
+        "bytes": 355551,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_kitty_cape/0d98f0ea04c7a439cc55316e70186c8fdd7a27eb3d74dfc08a5b3c2d0884152f.png",
         "w": 80,
         "h": 4096,
         "frames": 32,
@@ -151,11 +151,11 @@
       "name": "Rose Red",
       "public": true,
       "price": 650,
-      "rev": 1,
+      "rev": 2,
       "texture": {
-        "sha256": "7f08ffa8f95e383b60903c369301300e02db74d4714838cb4452608f430a24a6",
-        "bytes": 11062,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_red_cape/7f08ffa8f95e383b60903c369301300e02db74d4714838cb4452608f430a24a6.png",
+        "sha256": "f0d918405f578b28903f015d9f0ddb9f85e59a26e25de27e9320b075781f7146",
+        "bytes": 9750,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_red_cape/f0d918405f578b28903f015d9f0ddb9f85e59a26e25de27e9320b075781f7146.png",
         "w": 512,
         "h": 256
       },
@@ -172,9 +172,9 @@
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_red_cape/8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad.json"
       },
       "animation": {
-        "sha256": "698b670357e316de23ecf9cc7a9f02a98892d823e86abf5b56c96e86fec662f9",
-        "bytes": 543489,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_red_cape/698b670357e316de23ecf9cc7a9f02a98892d823e86abf5b56c96e86fec662f9.png",
+        "sha256": "1861f9e84f97aad1ef7edf722b19ec098ebdd5d3723ee5b0fd01f56664153d53",
+        "bytes": 465329,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_red_cape/1861f9e84f97aad1ef7edf722b19ec098ebdd5d3723ee5b0fd01f56664153d53.png",
         "w": 80,
         "h": 6144,
         "frames": 48,
@@ -187,11 +187,11 @@
       "name": "Rose Blue",
       "public": true,
       "price": 650,
-      "rev": 1,
+      "rev": 2,
       "texture": {
-        "sha256": "3a1e3e2c46be4c356d106c43fe69b2ce88d9cf488a7e85d106cbe6800aac6f0b",
-        "bytes": 11222,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_blue_cape/3a1e3e2c46be4c356d106c43fe69b2ce88d9cf488a7e85d106cbe6800aac6f0b.png",
+        "sha256": "7ef985db6595a121bffd950e7bf1cf9bad0c81e342a9ef7286005def0dd3adf6",
+        "bytes": 9970,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_blue_cape/7ef985db6595a121bffd950e7bf1cf9bad0c81e342a9ef7286005def0dd3adf6.png",
         "w": 512,
         "h": 256
       },
@@ -208,9 +208,9 @@
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_blue_cape/8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad.json"
       },
       "animation": {
-        "sha256": "ead3a6388e41acd4b572818d7366395b3d9e58a2eba85bcbe22a11800ae50f30",
-        "bytes": 552112,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_blue_cape/ead3a6388e41acd4b572818d7366395b3d9e58a2eba85bcbe22a11800ae50f30.png",
+        "sha256": "d9836232b053cf5f08244bdb7f8d7c49a6cadfdae125094cc6b632ad5a9dfa61",
+        "bytes": 476131,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_blue_cape/d9836232b053cf5f08244bdb7f8d7c49a6cadfdae125094cc6b632ad5a9dfa61.png",
         "w": 80,
         "h": 6144,
         "frames": 48,
