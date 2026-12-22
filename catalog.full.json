@@ -1,5 +1,5 @@
 {
-  "rev": 1797532700585,
+  "rev": 1797971737178,
   "cosmetics": [
     {
       "id": "veyron_admin_cape",
@@ -674,6 +674,42 @@
         "h": 6144,
         "frames": 48,
         "fps": 16
+      }
+    },
+    {
+      "id": "veyron_skeleton_duo_cape",
+      "type": "cape",
+      "name": "Skeleton Dance Duo",
+      "public": false,
+      "price": 0,
+      "rev": 1,
+      "texture": {
+        "sha256": "1d3f027f46aa60a22903bc0bb1b40c8744206617e788ca4cc36a5d37b2ba2bc5",
+        "bytes": 17342,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_skeleton_duo_cape/1d3f027f46aa60a22903bc0bb1b40c8744206617e788ca4cc36a5d37b2ba2bc5.png",
+        "w": 512,
+        "h": 256
+      },
+      "preview": {
+        "sha256": "5823e1d5b991b8e34210c186fb58e93c02a6c585f290a22e2bfa75bc1a40583f",
+        "bytes": 47325,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_skeleton_duo_cape/5823e1d5b991b8e34210c186fb58e93c02a6c585f290a22e2bfa75bc1a40583f.png",
+        "w": 256,
+        "h": 256
+      },
+      "model": {
+        "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
+        "bytes": 767,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_skeleton_duo_cape/8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad.json"
+      },
+      "animation": {
+        "sha256": "66d715aae3e33dcf0d878998f582c7b9b669cc8db84bfc32f23328292c26ce6a",
+        "bytes": 496439,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_skeleton_duo_cape/66d715aae3e33dcf0d878998f582c7b9b669cc8db84bfc32f23328292c26ce6a.png",
+        "w": 80,
+        "h": 5376,
+        "frames": 42,
+        "fps": 15
       }
     }
   ]
