@@ -392,7 +392,7 @@
       "id": "veyron_lt5_cape",
       "type": "cape",
       "name": "LT5 lil bro",
-      "public": false,
+      "public": true,
       "price": 0,
       "rev": 1,
       "texture": {
