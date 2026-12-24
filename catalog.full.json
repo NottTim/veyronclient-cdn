@@ -591,6 +591,55 @@
         "bytes": 0,
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_test_hat/d29e1b258f41161898365430dc6fec6d9ad611d34ed32e807452124f65176855.json"
       }
+    },
+    {
+      "id": "veyron_skeleton_duo_cape",
+      "type": "cape",
+      "name": "Skeleton Dance Duo",
+      "public": false,
+      "price": 0,
+      "rev": 1,
+      "texture": {
+        "sha256": "1d3f027f46aa60a22903bc0bb1b40c8744206617e788ca4cc36a5d37b2ba2bc5",
+        "bytes": 17342,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_skeleton_duo_cape/1d3f027f46aa60a22903bc0bb1b40c8744206617e788ca4cc36a5d37b2ba2bc5.png",
+        "w": 512,
+        "h": 256
+      },
+      "model": {
+        "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
+        "bytes": 767,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_skeleton_duo_cape/8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad.json"
+      },
+      "animation": {
+        "sha256": "66d715aae3e33dcf0d878998f582c7b9b669cc8db84bfc32f23328292c26ce6a",
+        "bytes": 496439,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_skeleton_duo_cape/66d715aae3e33dcf0d878998f582c7b9b669cc8db84bfc32f23328292c26ce6a.png",
+        "w": 80,
+        "h": 5376,
+        "frames": 42,
+        "fps": 15
+      }
+    },
+    {
+      "id": "cat_ears_hat",
+      "type": "hat",
+      "name": "Cat Ears",
+      "public": true,
+      "price": 250,
+      "rev": 1,
+      "texture": {
+        "sha256": "dfb3c1b8ecbcb9772033d57e0c19cf494dd07c5a12d77bb4e9e2e7314a2697be",
+        "bytes": 185,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_test_hat/dfb3c1b8ecbcb9772033d57e0c19cf494dd07c5a12d77bb4e9e2e7314a2697be.png",
+        "w": 64,
+        "h": 64
+      },
+      "model": {
+        "sha256": "c5c1dcdc927029cb0c650045821ad66eabd1bcac60a1a2cc181973d3e8628f3e",
+        "bytes": 1007,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_test_hat/c5c1dcdc927029cb0c650045821ad66eabd1bcac60a1a2cc181973d3e8628f3e.json"
+      }
     }
   ]
 }
