@@ -631,14 +631,14 @@
       "texture": {
         "sha256": "dfb3c1b8ecbcb9772033d57e0c19cf494dd07c5a12d77bb4e9e2e7314a2697be",
         "bytes": 185,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_test_hat/dfb3c1b8ecbcb9772033d57e0c19cf494dd07c5a12d77bb4e9e2e7314a2697be.png",
-        "w": 64,
-        "h": 64
+        "url": "https://cdn.veyronclient.net/cosmetics/cat_ears_hat/dfb3c1b8ecbcb9772033d57e0c19cf494dd07c5a12d77bb4e9e2e7314a2697be.png",
+        "w": 16,
+        "h": 16
       },
       "model": {
         "sha256": "c5c1dcdc927029cb0c650045821ad66eabd1bcac60a1a2cc181973d3e8628f3e",
         "bytes": 1007,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_test_hat/c5c1dcdc927029cb0c650045821ad66eabd1bcac60a1a2cc181973d3e8628f3e.json"
+        "url": "https://cdn.veyronclient.net/cosmetics/cat_ears_hat/c5c1dcdc927029cb0c650045821ad66eabd1bcac60a1a2cc181973d3e8628f3e.json"
       }
     }
   ]
