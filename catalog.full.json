@@ -573,6 +573,26 @@
       }
     },
     {
+      "id": "christmas_hat",
+      "type": "hat",
+      "name": "Christmas Hat",
+      "public": true,
+      "price": 0,
+      "rev": 1,
+      "texture": {
+        "sha256": "d8454214d7efe98ea4d1a8f67e0aa727178587100696b8c6705dcd84ee752979",
+        "bytes": 1016,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_test_hat/d8454214d7efe98ea4d1a8f67e0aa727178587100696b8c6705dcd84ee752979.png",
+        "w": 64,
+        "h": 64
+      },
+      "model": {
+        "sha256": "d29e1b258f41161898365430dc6fec6d9ad611d34ed32e807452124f65176855",
+        "bytes": 877,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_test_hat/d29e1b258f41161898365430dc6fec6d9ad611d34ed32e807452124f65176855.json"
+      }
+    },
+    {
       "id": "veyron_test_hat",
       "type": "hat",
       "name": "Veyron Test Hat",
