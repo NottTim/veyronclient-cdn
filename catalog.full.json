@@ -629,9 +629,9 @@
       "price": 250,
       "rev": 1,
       "texture": {
-        "sha256": "dfb3c1b8ecbcb9772033d57e0c19cf494dd07c5a12d77bb4e9e2e7314a2697be",
-        "bytes": 185,
-        "url": "https://cdn.veyronclient.net/cosmetics/cat_ears_hat/dfb3c1b8ecbcb9772033d57e0c19cf494dd07c5a12d77bb4e9e2e7314a2697be.png",
+        "sha256": "41e020c203c4dcd5e5bd9c552593816e9fcbbde9ee5b5a387464a31593f46438",
+        "bytes": 187,
+        "url": "https://cdn.veyronclient.net/cosmetics/cat_ears_hat/41e020c203c4dcd5e5bd9c552593816e9fcbbde9ee5b5a387464a31593f46438.png",
         "w": 16,
         "h": 16
       },
