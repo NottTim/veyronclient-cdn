@@ -583,8 +583,8 @@
         "sha256": "b93c531501c1323729c3488f73f2eda8b2f2e49eb1627fcc33614e36343ec598",
         "bytes": 1016,
         "url": "https://cdn.veyronclient.net/cosmetics/christmas_hat/b93c531501c1323729c3488f73f2eda8b2f2e49eb1627fcc33614e36343ec598.png",
-        "w": 64,
-        "h": 64
+        "w": 128,
+        "h": 128
       },
       "model": {
         "sha256": "88480d061869061f2ef9c5a8fc071fff8a889806f55000c98f58b155cae402b6",
