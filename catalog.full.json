@@ -15,13 +15,6 @@
         "w": 512,
         "h": 256
       },
-      "preview": {
-        "sha256": "0c81e691745f4b0918ea59ce2d07099e5c658c3afd58509b7acffc9b228d1fbe",
-        "bytes": 15244,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_admin_cape/0c81e691745f4b0918ea59ce2d07099e5c658c3afd58509b7acffc9b228d1fbe.png",
-        "w": 256,
-        "h": 256
-      },
       "model": {
         "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
         "bytes": 767,
@@ -49,13 +42,6 @@
         "bytes": 18889,
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_beta_cape/1c8488116ca40af26ee27465ac13559e10f07d1c68e57f32e80d81b8893a8b17.png",
         "w": 512,
-        "h": 256
-      },
-      "preview": {
-        "sha256": "5af8e089499f9ec3858cdadbf14265d0ddf413028986de5137136f725c1b15bf",
-        "bytes": 19350,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_beta_cape/5af8e089499f9ec3858cdadbf14265d0ddf413028986de5137136f725c1b15bf.png",
-        "w": 256,
         "h": 256
       },
       "model": {
@@ -87,13 +73,6 @@
         "w": 512,
         "h": 256
       },
-      "preview": {
-        "sha256": "f69a7e5c00ca4c07785db93158f4f41a0341208362d515881d737b05549c17b9",
-        "bytes": 16049,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_booster_cape/f69a7e5c00ca4c07785db93158f4f41a0341208362d515881d737b05549c17b9.png",
-        "w": 256,
-        "h": 256
-      },
       "model": {
         "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
         "bytes": 767,
@@ -121,13 +100,6 @@
         "bytes": 9019,
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_coowner_cape/eaa0b713e9134beac326a1e847c7e600410284b69b0a083b5362a47e9c69c062.png",
         "w": 512,
-        "h": 256
-      },
-      "preview": {
-        "sha256": "449bf3f65b670d497642435b7e26d80d550ffc4889aa6f21c7593b80ac420bdc",
-        "bytes": 9843,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_coowner_cape/449bf3f65b670d497642435b7e26d80d550ffc4889aa6f21c7593b80ac420bdc.png",
-        "w": 256,
         "h": 256
       },
       "model": {
@@ -159,13 +131,6 @@
         "w": 512,
         "h": 256
       },
-      "preview": {
-        "sha256": "d57a8530503cf56d40ddd198bd9d27211a64c4ef17e8d37bb61b56223a538269",
-        "bytes": 22490,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_developer_cape/d57a8530503cf56d40ddd198bd9d27211a64c4ef17e8d37bb61b56223a538269.png",
-        "w": 256,
-        "h": 256
-      },
       "model": {
         "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
         "bytes": 767,
@@ -193,13 +158,6 @@
         "bytes": 23320,
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_lightning_cape/f6ca7757fef190cdbfa05196e8a4b5c1f8b86be5d0f305be6983f50848546d93.png",
         "w": 512,
-        "h": 256
-      },
-      "preview": {
-        "sha256": "70e9d2fc30905d4030776f80ade65ee2d7a5374b02b072a94f349630f3a0cd4d",
-        "bytes": 50889,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_lightning_cape/70e9d2fc30905d4030776f80ade65ee2d7a5374b02b072a94f349630f3a0cd4d.png",
-        "w": 256,
         "h": 256
       },
       "model": {
@@ -231,13 +189,6 @@
         "w": 512,
         "h": 256
       },
-      "preview": {
-        "sha256": "b8893d020e1a16a6cea244e88a8a2d0c7db024c06a1f1ec5c01824dd753e89d6",
-        "bytes": 19660,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_media_cape/b8893d020e1a16a6cea244e88a8a2d0c7db024c06a1f1ec5c01824dd753e89d6.png",
-        "w": 256,
-        "h": 256
-      },
       "model": {
         "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
         "bytes": 767,
@@ -265,13 +216,6 @@
         "bytes": 11559,
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_owner_cape/f00eb5101f5b94f06aa53160a49996eb9458c6123fbb0511847c6dfa6b0d3b9d.png",
         "w": 512,
-        "h": 256
-      },
-      "preview": {
-        "sha256": "43a1031e04ea13c99acfb72022134e80f061325e4380e6493a5d97c4ab18be66",
-        "bytes": 12222,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_owner_cape/43a1031e04ea13c99acfb72022134e80f061325e4380e6493a5d97c4ab18be66.png",
-        "w": 256,
         "h": 256
       },
       "model": {
@@ -303,13 +247,6 @@
         "w": 64,
         "h": 32
       },
-      "preview": {
-        "sha256": "1556261a4decd3b34ca6ac5cb7f606ff8fd18d074277664d1723593947689fd3",
-        "bytes": 55125,
-        "url": "https://cdn.veyronclient.net/cosmetics/example_cape/1556261a4decd3b34ca6ac5cb7f606ff8fd18d074277664d1723593947689fd3.png",
-        "w": 256,
-        "h": 256
-      },
       "model": {
         "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
         "bytes": 767,
@@ -328,13 +265,6 @@
         "bytes": 8856,
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_cape/469be675fb16c056c8ec30343a149c7c5df14caedf1c94b3602a98dde75f270f.png",
         "w": 512,
-        "h": 256
-      },
-      "preview": {
-        "sha256": "84f9703a8fec0e6010072c3b41cef1a2925386a1cfca0226e225fb4143a01072",
-        "bytes": 12604,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_cape/84f9703a8fec0e6010072c3b41cef1a2925386a1cfca0226e225fb4143a01072.png",
-        "w": 256,
         "h": 256
       },
       "model": {
@@ -366,13 +296,6 @@
         "w": 512,
         "h": 256
       },
-      "preview": {
-        "sha256": "851e3ed2815b99d8d8bfaa389bdfc9d453ce31ad2cce9b83c06e32898cec9e1e",
-        "bytes": 74703,
-        "url": "https://cdn.veyronclient.net/cosmetics/natsuki_cape/851e3ed2815b99d8d8bfaa389bdfc9d453ce31ad2cce9b83c06e32898cec9e1e.png",
-        "w": 256,
-        "h": 256
-      },
       "model": {
         "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
         "bytes": 767,
@@ -400,13 +323,6 @@
         "bytes": 34225,
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_lt5_cape/41a11b84aef7e408075ed7ea67313462dbb0ef936be79b4cb4a7bc2ab343f1b2.png",
         "w": 512,
-        "h": 256
-      },
-      "preview": {
-        "sha256": "06d6f604bc61626e087e2abeddaa60f058ea62584d7144321df8838f88a19b52",
-        "bytes": 112827,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_lt5_cape/06d6f604bc61626e087e2abeddaa60f058ea62584d7144321df8838f88a19b52.png",
-        "w": 256,
         "h": 256
       },
       "model": {
@@ -438,13 +354,6 @@
         "w": 512,
         "h": 256
       },
-      "preview": {
-        "sha256": "55a2edcd93969b33873978bd241a89f152bd494e525544a298d5ec16102e7101",
-        "bytes": 49511,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_kitty_cape/55a2edcd93969b33873978bd241a89f152bd494e525544a298d5ec16102e7101.png",
-        "w": 256,
-        "h": 256
-      },
       "model": {
         "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
         "bytes": 767,
@@ -472,13 +381,6 @@
         "bytes": 9750,
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_red_cape/f0d918405f578b28903f015d9f0ddb9f85e59a26e25de27e9320b075781f7146.png",
         "w": 512,
-        "h": 256
-      },
-      "preview": {
-        "sha256": "6ba802f2b083dae9d8cc85fdc926b4e60d7f1df788eec602368af59674e38830",
-        "bytes": 27601,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_red_cape/6ba802f2b083dae9d8cc85fdc926b4e60d7f1df788eec602368af59674e38830.png",
-        "w": 256,
         "h": 256
       },
       "model": {
@@ -510,13 +412,6 @@
         "w": 512,
         "h": 256
       },
-      "preview": {
-        "sha256": "618afae5e38a7caa09924af03e1244a76a947fb4d2ce7d88f2d259f4ebd0c0fa",
-        "bytes": 28321,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_rose_blue_cape/618afae5e38a7caa09924af03e1244a76a947fb4d2ce7d88f2d259f4ebd0c0fa.png",
-        "w": 256,
-        "h": 256
-      },
       "model": {
         "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
         "bytes": 767,
@@ -544,13 +439,6 @@
         "bytes": 11100,
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_clover_cape/6d0efcd0ba67863fabfb33507c6b2f02fe999666f3bdf2e1b4fc17948a4acd9c.png",
         "w": 512,
-        "h": 256
-      },
-      "preview": {
-        "sha256": "a9fbd0b0685cc1832cc1a02b65142ef6290fde3afbe26c3b395d6e5de9a7ce58",
-        "bytes": 31015,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_clover_cape/a9fbd0b0685cc1832cc1a02b65142ef6290fde3afbe26c3b395d6e5de9a7ce58.png",
-        "w": 256,
         "h": 256
       },
       "model": {
@@ -582,13 +470,6 @@
         "w": 512,
         "h": 256
       },
-      "preview": {
-        "sha256": "43c3643db26796ada399e49c9a228d42899a15cf7280f340f5d4272af9a979a9",
-        "bytes": 39757,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_pink_hearts_cape/43c3643db26796ada399e49c9a228d42899a15cf7280f340f5d4272af9a979a9.png",
-        "w": 256,
-        "h": 256
-      },
       "model": {
         "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
         "bytes": 767,
@@ -616,13 +497,6 @@
         "bytes": 22944,
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_christmas_cape/9da8f8761ef319dfb4c9770b994fefc3ad88ea577666ebbfbbb16caec639df60.png",
         "w": 512,
-        "h": 256
-      },
-      "preview": {
-        "sha256": "dda58d33c705d1caaf79bae8d4a2c323f5f36a9a28f3193c4b0e299b029edf11",
-        "bytes": 94751,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_christmas_cape/dda58d33c705d1caaf79bae8d4a2c323f5f36a9a28f3193c4b0e299b029edf11.png",
-        "w": 256,
         "h": 256
       },
       "model": {
@@ -654,13 +528,6 @@
         "w": 512,
         "h": 256
       },
-      "preview": {
-        "sha256": "8947056241017e73e970d84df2164769e137c257a451bd2d4ab3e28e6a257ce8",
-        "bytes": 19055,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_snowman_cape/8947056241017e73e970d84df2164769e137c257a451bd2d4ab3e28e6a257ce8.png",
-        "w": 256,
-        "h": 256
-      },
       "model": {
         "sha256": "8c08d0cdf9cbde5fd42d5b348b843028c2d26786527e55518cdeef7f8f7170ad",
         "bytes": 767,
@@ -688,13 +555,6 @@
         "bytes": 17342,
         "url": "https://cdn.veyronclient.net/cosmetics/veyron_skeleton_duo_cape/1d3f027f46aa60a22903bc0bb1b40c8744206617e788ca4cc36a5d37b2ba2bc5.png",
         "w": 512,
-        "h": 256
-      },
-      "preview": {
-        "sha256": "5823e1d5b991b8e34210c186fb58e93c02a6c585f290a22e2bfa75bc1a40583f",
-        "bytes": 47325,
-        "url": "https://cdn.veyronclient.net/cosmetics/veyron_skeleton_duo_cape/5823e1d5b991b8e34210c186fb58e93c02a6c585f290a22e2bfa75bc1a40583f.png",
-        "w": 256,
         "h": 256
       },
       "model": {
