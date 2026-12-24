@@ -580,9 +580,9 @@
       "price": 0,
       "rev": 1,
       "texture": {
-        "sha256": "630d7b2a2f2e387517f728fa5e2ea3696aa1965565cd303237f9361f32a30c75",
-        "bytes": 820,
-        "url": "https://cdn.veyronclient.net/cosmetics/christmas_hat/630d7b2a2f2e387517f728fa5e2ea3696aa1965565cd303237f9361f32a30c75.png",
+        "sha256": "2b5c5db50b4b21591a0936a9e0291d5d34ef75de088f1a153f23f3f7bcdab55e",
+        "bytes": 821,
+        "url": "https://cdn.veyronclient.net/cosmetics/christmas_hat/2b5c5db50b4b21591a0936a9e0291d5d34ef75de088f1a153f23f3f7bcdab55e.png",
         "w": 64,
         "h": 64
       },
