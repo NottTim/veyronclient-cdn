@@ -660,6 +660,26 @@
         "bytes": 1007,
         "url": "https://cdn.veyronclient.net/cosmetics/cat_ears_hat/c5c1dcdc927029cb0c650045821ad66eabd1bcac60a1a2cc181973d3e8628f3e.json"
       }
+    },
+    {
+      "id": "arrow_head_hat",
+      "type": "hat",
+      "name": "Arrow Head",
+      "public": true,
+      "price": 250,
+      "rev": 1,
+      "texture": {
+        "sha256": "9ECD251B949C2DF810ABBACC5775DB54AA93CC8CC27C2C8E6143723F0A1DC8A8",
+        "bytes": 501,
+        "url": "https://cdn.veyronclient.net/cosmetics/arrow_head_hat/9ECD251B949C2DF810ABBACC5775DB54AA93CC8CC27C2C8E6143723F0A1DC8A8.png",
+        "w": 64,
+        "h": 64
+      },
+      "model": {
+        "sha256": "31F16342AFDD09CC2ED9E1E4B0D0C825C51D37DF23BB2383B1F439C538515094",
+        "bytes": 1939,
+        "url": "https://cdn.veyronclient.net/cosmetics/arrow_head_hat/31F16342AFDD09CC2ED9E1E4B0D0C825C51D37DF23BB2383B1F439C538515094.json"
+      }
     }
   ]
 }
