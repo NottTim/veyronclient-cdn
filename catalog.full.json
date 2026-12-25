@@ -665,7 +665,7 @@
       "id": "arrow_head_hat",
       "type": "hat",
       "name": "Arrow Head",
-      "public": true,
+      "public": false,
       "price": 250,
       "rev": 1,
       "texture": {
