@@ -596,7 +596,7 @@
       "id": "veyron_test_hat",
       "type": "hat",
       "name": "Veyron Test Hat",
-      "public": true,
+      "public": false,
       "price": 250,
       "rev": 1,
       "texture": {
@@ -665,7 +665,7 @@
       "id": "arrow_head_hat",
       "type": "hat",
       "name": "Arrow Head",
-      "public": false,
+      "public": true,
       "price": 250,
       "rev": 1,
       "texture": {
