@@ -669,16 +669,16 @@
       "price": 250,
       "rev": 1,
       "texture": {
-        "sha256": "9ECD251B949C2DF810ABBACC5775DB54AA93CC8CC27C2C8E6143723F0A1DC8A8",
-        "bytes": 501,
-        "url": "https://cdn.veyronclient.net/cosmetics/arrow_head_hat/9ECD251B949C2DF810ABBACC5775DB54AA93CC8CC27C2C8E6143723F0A1DC8A8.png",
+        "sha256": "C06742A9B456EB0198E9BDD84B5219E7EE0C7AA2E981DE009956D62C39D6352D",
+        "bytes": 618,
+        "url": "https://cdn.veyronclient.net/cosmetics/arrow_head_hat/C06742A9B456EB0198E9BDD84B5219E7EE0C7AA2E981DE009956D62C39D6352D.png",
         "w": 64,
         "h": 64
       },
       "model": {
-        "sha256": "31F16342AFDD09CC2ED9E1E4B0D0C825C51D37DF23BB2383B1F439C538515094",
+        "sha256": "EC5A9076D66ABF987B455926CB56E134C01FD4B62618BE256F94E44A32EB5B75",
         "bytes": 1939,
-        "url": "https://cdn.veyronclient.net/cosmetics/arrow_head_hat/31F16342AFDD09CC2ED9E1E4B0D0C825C51D37DF23BB2383B1F439C538515094.json"
+        "url": "https://cdn.veyronclient.net/cosmetics/arrow_head_hat/EC5A9076D66ABF987B455926CB56E134C01FD4B62618BE256F94E44A32EB5B75.json"
       }
     },
     {
