@@ -676,6 +676,33 @@
         "bytes": 2510,
         "url": "https://cdn.veyronclient.net/cosmetics/straw_hat_hat/f69283d5d1671df1816f8daf874e0c6300bb9dae4f25f13bae1f660ec79fc1b1.json"
       }
+    },
+    {
+      "id": "gold_halo_hat",
+      "type": "hat",
+      "name": "Gold Halo",
+      "public": true,
+      "price": 250,
+      "website_preview_offset" : 0,
+      "rev": 1,
+      "texture": {
+        "sha256": "D56E0C31F8B6A75050644E6C8CC115315FC28BCCDF30D757897A2C67C92342DE",
+        "bytes": 426,
+        "url": "https://cdn.veyronclient.net/cosmetics/gold_halo_hat/D56E0C31F8B6A75050644E6C8CC115315FC28BCCDF30D757897A2C67C92342DE.png",
+        "w": 32,
+        "h": 32
+      },
+      "model": {
+        "sha256": "3B0CCB54804CD727A906D709B5A7DAFA3DC8232138BDE7267829AB848B6E299F",
+        "bytes": 647,
+        "url": "https://cdn.veyronclient.net/cosmetics/gold_halo_hat/3B0CCB54804CD727A906D709B5A7DAFA3DC8232138BDE7267829AB848B6E299F.json"
+      },
+      {
+      "animation": {
+        "sha256": "E3DBB140FC20A88BB02B8C1CEF334F3CECB2B11399B669ACD928885ED04E78D5",
+        "bytes": 347,
+        "url": "https://cdn.veyronclient.net/cosmetics/gold_halo_hat/E3DBB140FC20A88BB02B8C1CEF334F3CECB2B11399B669ACD928885ED04E78D5.json"
+      }
     }
   ]
 }
