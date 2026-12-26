@@ -620,7 +620,7 @@
       "name": "Cat Ears",
       "public": true,
       "price": 250,
-      "website_preview_offset" : 1,
+      "website_preview_offset" : 2,
       "rev": 1,
       "texture": {
         "sha256": "41e020c203c4dcd5e5bd9c552593816e9fcbbde9ee5b5a387464a31593f46438",
@@ -641,7 +641,7 @@
       "name": "Arrow Head",
       "public": true,
       "price": 250,
-      "website_preview_offset" : 2,
+      "website_preview_offset" : 4,
       "rev": 1,
       "texture": {
         "sha256": "C06742A9B456EB0198E9BDD84B5219E7EE0C7AA2E981DE009956D62C39D6352D",
@@ -662,7 +662,7 @@
       "name": "Straw Hat",
       "public": true,
       "price": 250,
-      "website_preview_offset" : 1,
+      "website_preview_offset" : 2,
       "rev": 1,
       "texture": {
         "sha256": "f56d481bff0fe46a00d074e4abb2a6c95de1344227902b47d440386a4835be7f",
