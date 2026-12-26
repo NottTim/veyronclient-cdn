@@ -577,7 +577,7 @@
       "type": "hat",
       "name": "Christmas Hat",
       "public": true,
-      "price": 0,
+      "price": 250,
       "website_preview_offset" : 0,
       "rev": 1,
       "texture": {
