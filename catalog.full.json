@@ -680,6 +680,26 @@
         "bytes": 1939,
         "url": "https://cdn.veyronclient.net/cosmetics/arrow_head_hat/31F16342AFDD09CC2ED9E1E4B0D0C825C51D37DF23BB2383B1F439C538515094.json"
       }
+    },
+    {
+      "id": "straw_hat_hat",
+      "type": "hat",
+      "name": "Straw Hat",
+      "public": true,
+      "price": 250,
+      "rev": 1,
+      "texture": {
+        "sha256": "f56d481bff0fe46a00d074e4abb2a6c95de1344227902b47d440386a4835be7f",
+        "bytes": 3741,
+        "url": "https://cdn.veyronclient.net/cosmetics/straw_hat_hat/f56d481bff0fe46a00d074e4abb2a6c95de1344227902b47d440386a4835be7f.png",
+        "w": 128,
+        "h": 128
+      },
+      "model": {
+        "sha256": "a37c23b4cacef9db16d3b29a2731f58a2b8d78e0c0e3e6f1e36351f7c34881c9",
+        "bytes": 2442,
+        "url": "https://cdn.veyronclient.net/cosmetics/straw_hat_hat/a37c23b4cacef9db16d3b29a2731f58a2b8d78e0c0e3e6f1e36351f7c34881c9.json"
+      }
     }
   ]
 }
