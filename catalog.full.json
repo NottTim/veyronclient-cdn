@@ -641,7 +641,7 @@
       "name": "Arrow Head",
       "public": true,
       "price": 250,
-      "website_preview_offset" : 10,
+      "website_preview_offset" : 5,
       "rev": 1,
       "texture": {
         "sha256": "C06742A9B456EB0198E9BDD84B5219E7EE0C7AA2E981DE009956D62C39D6352D",
