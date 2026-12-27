@@ -702,6 +702,27 @@
         "bytes": 347,
         "url": "https://cdn.veyronclient.net/cosmetics/gold_halo_hat/E3DBB140FC20A88BB02B8C1CEF334F3CECB2B11399B669ACD928885ED04E78D5.json"
       }
-    }
+    },
+    {
+      "id": "headset_hat",
+      "type": "hat",
+      "name": "Headset",
+      "public": true,
+      "price": 250,
+      "website_preview_offset" : 4,
+      "rev": 1,
+      "texture": {
+        "sha256": "61F6D038A4C7C5E6032E68D539F43561453CB4D5824E850A90CF5D067F936A40",
+        "bytes": 654,
+        "url": "https://cdn.veyronclient.net/cosmetics/headset_hat/61F6D038A4C7C5E6032E68D539F43561453CB4D5824E850A90CF5D067F936A40.png",
+        "w": 64,
+        "h": 64
+      },
+      "model": {
+        "sha256": "125683DED4008A3BC6F0455DD8BD3DA1D0302092D45BEA73305205D93533C09D",
+        "bytes": 1006,
+        "url": "https://cdn.veyronclient.net/cosmetics/headset_hat/125683DED4008A3BC6F0455DD8BD3DA1D0302092D45BEA73305205D93533C09D.json"
+      }
+    },
   ]
 }
