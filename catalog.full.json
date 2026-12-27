@@ -729,25 +729,25 @@
       "type": "wings",
       "name": "Dragon Wings",
       "public": false,
-      "price": 250,
+      "price": 1200,
       "website_preview_offset": 0,
       "rev": 1,
       "texture": {
-        "sha256": "e61578ec6421f91e1720dcdd9f169496059cf1b4eb0cd476c6a34a6cbf62eb72",
-        "bytes": 1496,
-        "url": "https://cdn.veyronclient.net/cosmetics/dragon_wings/e61578ec6421f91e1720dcdd9f169496059cf1b4eb0cd476c6a34a6cbf62eb72.png",
+        "sha256": "2a95d2be3b9163571076c902646dc95fe8a65d89d51b7dc3d309accc2a5a6163",
+        "bytes": 1520,
+        "url": "https://cdn.veyronclient.net/cosmetics/dragon_wings/2a95d2be3b9163571076c902646dc95fe8a65d89d51b7dc3d309accc2a5a6163.png",
         "w": 128,
         "h": 128
       },
       "model": {
-        "sha256": "bdbadd355c2dbe363676deea110e59415f2567b9f41157d795ab2ae1f987b1ce",
-        "bytes": 2624,
-        "url": "https://cdn.veyronclient.net/cosmetics/dragon_wings/bdbadd355c2dbe363676deea110e59415f2567b9f41157d795ab2ae1f987b1ce.json"
+        "sha256": "dbb0dede74168a533eaacdb4fcd9c3819c4fca13ea0dd5ecef6cede7cca86546",
+        "bytes": 2429,
+        "url": "https://cdn.veyronclient.net/cosmetics/dragon_wings/dbb0dede74168a533eaacdb4fcd9c3819c4fca13ea0dd5ecef6cede7cca86546.json"
       },
       "animation": {
-        "sha256": "8f85b2951a5f159b258351f670dcd765afdb40d4e5c751d1e1b0f8808eecb238",
-        "bytes": 2291,
-        "url": "https://cdn.veyronclient.net/cosmetics/dragon_wings/8f85b2951a5f159b258351f670dcd765afdb40d4e5c751d1e1b0f8808eecb238.json"
+        "sha256": "88e038fe55efef40396b32eff2df8eabcbf34c7855711151f0a61417d59a4913",
+        "bytes": 2276,
+        "url": "https://cdn.veyronclient.net/cosmetics/dragon_wings/88e038fe55efef40396b32eff2df8eabcbf34c7855711151f0a61417d59a4913.json"
       }
     }
   ]
