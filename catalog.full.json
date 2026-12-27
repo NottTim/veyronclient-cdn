@@ -707,7 +707,7 @@
       "id": "headset_hat",
       "type": "hat",
       "name": "Headset",
-      "public": true,
+      "public": false,
       "price": 250,
       "website_preview_offset" : 4,
       "rev": 1,
