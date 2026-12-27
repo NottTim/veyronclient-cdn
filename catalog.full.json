@@ -723,6 +723,32 @@
         "bytes": 1006,
         "url": "https://cdn.veyronclient.net/cosmetics/headset_hat/125683DED4008A3BC6F0455DD8BD3DA1D0302092D45BEA73305205D93533C09D.json"
       }
+    },
+    {
+      "id": "dragon_wings",
+      "type": "wings",
+      "name": "Dragon Wings",
+      "public": false,
+      "price": 250,
+      "website_preview_offset": 0,
+      "rev": 1,
+      "texture": {
+        "sha256": "e61578ec6421f91e1720dcdd9f169496059cf1b4eb0cd476c6a34a6cbf62eb72",
+        "bytes": 1496,
+        "url": "https://cdn.veyronclient.net/cosmetics/dragon_wings/e61578ec6421f91e1720dcdd9f169496059cf1b4eb0cd476c6a34a6cbf62eb72.png",
+        "w": 128,
+        "h": 128
+      },
+      "model": {
+        "sha256": "bdbadd355c2dbe363676deea110e59415f2567b9f41157d795ab2ae1f987b1ce",
+        "bytes": 2624,
+        "url": "https://cdn.veyronclient.net/cosmetics/dragon_wings/bdbadd355c2dbe363676deea110e59415f2567b9f41157d795ab2ae1f987b1ce.json"
+      },
+      "animation": {
+        "sha256": "8f85b2951a5f159b258351f670dcd765afdb40d4e5c751d1e1b0f8808eecb238",
+        "bytes": 2291,
+        "url": "https://cdn.veyronclient.net/cosmetics/dragon_wings/8f85b2951a5f159b258351f670dcd765afdb40d4e5c751d1e1b0f8808eecb238.json"
+      }
     }
   ]
 }
