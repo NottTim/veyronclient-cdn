@@ -749,6 +749,32 @@
         "bytes": 2276,
         "url": "https://cdn.veyronclient.net/cosmetics/dragon_wings/88e038fe55efef40396b32eff2df8eabcbf34c7855711151f0a61417d59a4913.json"
       }
+    },
+    {
+      "id": "white_dragon_wings",
+      "type": "wings",
+      "name": "White Dragon Wings",
+      "public": true,
+      "price": 1200,
+      "website_preview_offset": 0,
+      "rev": 1,
+      "texture": {
+        "sha256": "e61578ec6421f91e1720dcdd9f169496059cf1b4eb0cd476c6a34a6cbf62eb72",
+        "bytes": 1520,
+        "url": "https://cdn.veyronclient.net/cosmetics/dragon_wings/color_white/e61578ec6421f91e1720dcdd9f169496059cf1b4eb0cd476c6a34a6cbf62eb72.png",
+        "w": 128,
+        "h": 128
+      },
+      "model": {
+        "sha256": "dbb0dede74168a533eaacdb4fcd9c3819c4fca13ea0dd5ecef6cede7cca86546",
+        "bytes": 2429,
+        "url": "https://cdn.veyronclient.net/cosmetics/dragon_wings/dbb0dede74168a533eaacdb4fcd9c3819c4fca13ea0dd5ecef6cede7cca86546.json"
+      },
+      "animation": {
+        "sha256": "88e038fe55efef40396b32eff2df8eabcbf34c7855711151f0a61417d59a4913",
+        "bytes": 2276,
+        "url": "https://cdn.veyronclient.net/cosmetics/dragon_wings/88e038fe55efef40396b32eff2df8eabcbf34c7855711151f0a61417d59a4913.json"
+      }
     }
   ]
 }
