@@ -728,7 +728,7 @@
       "id": "dragon_wings",
       "type": "wings",
       "name": "Dragon Wings",
-      "public": false,
+      "public": true,
       "price": 1200,
       "website_preview_offset": 0,
       "rev": 1,
