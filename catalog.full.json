@@ -801,6 +801,22 @@
         "bytes": 2306,
         "url": "https://cdn.veyronclient.net/cosmetics/angel_wings/92cda2a550a59c022c9d633a5cd8496558599ee22858a6ce2015a20795a80972.json"
       }
+    },
+    {
+      "id": "veyron_aura",
+      "type": "aura",
+      "name": "Veyron Aura",
+      "public": false,
+      "price": 0,
+      "website_preview_offset": 0,
+      "rev": 1,
+      "texture": {
+        "sha256": "5110b6427adba005df2f2d21de1e0e9d14a34145b78a1e6e1308469ae1147a43",
+        "bytes": 19929,
+        "url": "https://cdn.veyronclient.net/cosmetics/veyron_aura/5110b6427adba005df2f2d21de1e0e9d14a34145b78a1e6e1308469ae1147a43.png",
+        "w": 256,
+        "h": 256
+      }
     }
   ]
 }
