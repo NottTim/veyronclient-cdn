@@ -788,8 +788,8 @@
         "sha256": "a8712c1b88896a79dde261ff66f8cd3809f19abb3296dea10c9f73bef6fc48f2",
         "bytes": 966,
         "url": "https://cdn.veyronclient.net/cosmetics/angel_wings/a8712c1b88896a79dde261ff66f8cd3809f19abb3296dea10c9f73bef6fc48f2.png",
-        "w": 64,
-        "h": 64
+        "w": 128,
+        "h": 128
       },
       "model": {
         "sha256": "2cf25b5336c03d131ee3a03d27a0c07c6a2edf283d3c06526d2287beeebe9be9",
