@@ -151,7 +151,7 @@
       "type": "cape",
       "name": "Veyron Lightning Cape",
       "public": true,
-      "price": 150,
+      "price": 0,
       "rev": 1,
       "texture": {
         "sha256": "f6ca7757fef190cdbfa05196e8a4b5c1f8b86be5d0f305be6983f50848546d93",
