@@ -151,7 +151,7 @@
       "type": "cape",
       "name": "Veyron Lightning Cape",
       "public": true,
-      "price": 250,
+      "price": 150,
       "rev": 1,
       "texture": {
         "sha256": "f6ca7757fef190cdbfa05196e8a4b5c1f8b86be5d0f305be6983f50848546d93",
@@ -258,7 +258,7 @@
       "type": "cape",
       "name": "Veyron Rose Cape",
       "public": true,
-      "price": 650,
+      "price": 350,
       "rev": 2,
       "texture": {
         "sha256": "6ab579ccb4f1b13ebd83e07712dfca32998e3b24d03bd9f9466ca5f07a3a5569",
@@ -287,7 +287,7 @@
       "type": "cape",
       "name": "Natsuki Cape",
       "public": true,
-      "price": 650,
+      "price": 350,
       "rev": 1,
       "texture": {
         "sha256": "59da8c2b6ed59cd036a9607f96ac2d136b123045a4d16b300a423d7cdcd113d0",
@@ -345,7 +345,7 @@
       "type": "cape",
       "name": "Kitty",
       "public": true,
-      "price": 650,
+      "price": 350,
       "rev": 2,
       "texture": {
         "sha256": "f3eb689c54496cb7655804280eae6932f3b0e3b27fe98ad7918c561c44eac3da",
@@ -374,7 +374,7 @@
       "type": "cape",
       "name": "Rose Red",
       "public": true,
-      "price": 650,
+      "price": 350,
       "rev": 2,
       "texture": {
         "sha256": "f541a5e8f6410d747ae493f6b7ce02dc259999afb0c01ab0743f854c242bce11",
@@ -403,7 +403,7 @@
       "type": "cape",
       "name": "Rose Blue",
       "public": true,
-      "price": 650,
+      "price": 350,
       "rev": 2,
       "texture": {
         "sha256": "16b07f925fd255e44033de6cc0c56a69aaa098da366d1a6fbd1dd6caca457791",
@@ -432,7 +432,7 @@
       "type": "cape",
       "name": "Clover",
       "public": true,
-      "price": 650,
+      "price": 350,
       "rev": 2,
       "texture": {
         "sha256": "6d0efcd0ba67863fabfb33507c6b2f02fe999666f3bdf2e1b4fc17948a4acd9c",
@@ -461,7 +461,7 @@
       "type": "cape",
       "name": "Pink Hearts",
       "public": true,
-      "price": 650,
+      "price": 350,
       "rev": 2,
       "texture": {
         "sha256": "f9ea112e6a005ba4da525235310a7597c89560788249ae700088be912aea5442",
@@ -519,7 +519,7 @@
       "type": "cape",
       "name": "Snowman",
       "public": true,
-      "price": 650,
+      "price": 350,
       "rev": 2,
       "texture": {
         "sha256": "513bfcad7dfaf94fd32611b47ae3b0002e41f131ff7a41d69fc1d506c31869e4",
@@ -577,7 +577,7 @@
       "type": "hat",
       "name": "Christmas Hat",
       "public": true,
-      "price": 250,
+      "price": 150,
       "website_preview_offset" : 0,
       "rev": 1,
       "texture": {
@@ -598,7 +598,7 @@
       "type": "hat",
       "name": "Veyron Test Hat",
       "public": false,
-      "price": 250,
+      "price": 150,
       "website_preview_offset" : 0,
       "rev": 1,
       "texture": {
@@ -619,7 +619,7 @@
       "type": "hat",
       "name": "Cat Ears",
       "public": true,
-      "price": 250,
+      "price": 150,
       "website_preview_offset" : 2,
       "rev": 1,
       "texture": {
@@ -640,7 +640,7 @@
       "type": "hat",
       "name": "Arrow Head",
       "public": true,
-      "price": 250,
+      "price": 150,
       "website_preview_offset" : 5,
       "rev": 1,
       "texture": {
@@ -661,7 +661,7 @@
       "type": "hat",
       "name": "Straw Hat",
       "public": true,
-      "price": 250,
+      "price": 150,
       "website_preview_offset" : 2,
       "rev": 1,
       "texture": {
@@ -682,7 +682,7 @@
       "type": "hat",
       "name": "Gold Halo",
       "public": true,
-      "price": 250,
+      "price": 150,
       "website_preview_offset" : 0,
       "rev": 1,
       "texture": {
@@ -708,7 +708,7 @@
       "type": "hat",
       "name": "Headset",
       "public": false,
-      "price": 250,
+      "price": 150,
       "website_preview_offset" : 4,
       "rev": 1,
       "texture": {
@@ -729,7 +729,7 @@
       "type": "wings",
       "name": "Dragon Wings",
       "public": true,
-      "price": 1200,
+      "price": 600,
       "website_preview_offset": 0,
       "rev": 1,
       "texture": {
@@ -755,7 +755,7 @@
       "type": "wings",
       "name": "White Dragon Wings",
       "public": true,
-      "price": 1200,
+      "price": 600,
       "website_preview_offset": 0,
       "rev": 1,
       "texture": {
@@ -781,7 +781,7 @@
       "type": "wings",
       "name": "Angel Wings",
       "public": true,
-      "price": 1200,
+      "price": 600,
       "website_preview_offset": 0,
       "rev": 1,
       "texture": {
